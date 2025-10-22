@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "He46Kvviau0=",
+  "success": true,
+  "projectFilePath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/customerProject.api.csproj",
+  "expectedPackageFiles": [
+    "/home/jhonse/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "/home/jhonse/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

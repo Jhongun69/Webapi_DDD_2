@@ -1,0 +1,202 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/customerProject.api.csproj": {}
+  },
+  "projects": {
+    "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/customerProject.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/customerProject.Application.csproj",
+        "projectName": "customerProject.Application",
+        "projectPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/customerProject.Application.csproj",
+        "packagesPath": "/home/jhonse/.nuget/packages/",
+        "outputPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jhonse/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/customerProject.Domain.csproj": {
+                "projectPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/customerProject.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/customerProject.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/customerProject.Domain.csproj",
+        "projectName": "customerProject.Domain",
+        "projectPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/customerProject.Domain.csproj",
+        "packagesPath": "/home/jhonse/.nuget/packages/",
+        "outputPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jhonse/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/customerProject.api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/customerProject.api.csproj",
+        "projectName": "customerProject.api",
+        "projectPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/customerProject.api.csproj",
+        "packagesPath": "/home/jhonse/.nuget/packages/",
+        "outputPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jhonse/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/customerProject.Application.csproj": {
+                "projectPath": "/home/jhonse/Escritorio/Jhonse c#2/proyectos_ddd/customerProject.Application/customerProject.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
